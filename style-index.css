@@ -359,4 +359,13 @@ nav li a:hover::after {
   th, td {
     padding: 0.6rem 1rem;
   }
+    caption {
+    display: block;
+    width: 100%;
+    margin-bottom: 0.8rem;
+  }
+    td[data-label]::before {
+    content: attr(data-label) " : ";
+    font-weight: 700;
+  }
 }
