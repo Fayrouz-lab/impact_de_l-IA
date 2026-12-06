@@ -340,3 +340,23 @@ nav li a::after {
 nav li a:hover::after {
   transform: scaleX(1);
 }
+@media (max-width: 600px) {
+  thead {
+    display: none;            /* on cache la ligne d'en-tête */
+  }
+
+  table, tbody, tr, th, td {
+    display: block;           /* chaque cellule prend toute la largeur */
+    width: 100%;
+  }
+
+  tr {
+    margin-bottom: 1rem;
+    border-radius: 10px;
+    overflow: hidden;
+  }
+
+  th, td {
+    padding: 0.6rem 1rem;
+  }
+}
